@@ -1,0 +1,5 @@
+# Sources are downloaded by treesitter.nimble, the bindings (api.nim) are part of the repo
+/treesitter/*
+!/treesitter/api.nim
+nimcache
+*.exe
